@@ -1,0 +1,14 @@
+{% extends 'mailings/base.html' %}
+
+{% block title %}Регистрация{% endblock %}
+
+{% block content %}
+<h1>Регистрация</h1>
+<form method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit" class="btn btn-primary">Зарегистрироваться</button>
+</form>
+<br>
+<p>Уже есть аккаунт? <a href="/users/login/">Войти</a></p>
+{% endblock %}
