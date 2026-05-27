@@ -1,0 +1,9 @@
+{% extends 'mailings/base.html' %}
+
+{% block title %}Подтверждение email{% endblock %}
+
+{% block content %}
+<h1>Подтвердите email</h1>
+<p>На адрес <strong>{{ email }}</strong> отправлено письмо с ссылкой для подтверждения.</p>
+<p>Перейдите по ссылке в письме чтобы активировать аккаунт.</p>
+{% endblock %}
